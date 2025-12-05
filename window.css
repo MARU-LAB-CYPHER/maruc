@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 0;
+}
+ul {
+  list-style: none;
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+}
+ul li {
+  display: inline-block;
+  position: relative;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+ul li ul .dropdown li {
+  display: block;
+}
+ul li ul.dropdown {
+  width: 300%;
+  background: rgb(74, 65, 65);
+  position: absolute;
+  z-index: 1;
+  display: none;
+  height: 500px;
+}
+ul li a:hover {
+  color: rgb(7, 111, 7);
+}
+
+ul li img {
+  width: 100px;
+  height: 70px;
+  padding-top: -20px;
+  min-width: 160px;
+}
+.three img {
+  width: 100%;
+  height: 510px;
+}
+.four {
+  padding: 20px 0px 0px;
+}
+.me {
+  padding-right: 60px;
+}
+.five b {
+  color: white;
+  position: relative;
+  top: -400px;
+  /* padding-left: 400px; */
+}
+.five h1 {
+  padding-left: 400px;
+  font-size: 50px;
+}
+.five h4 {
+  padding-left: 300px;
+  font-size: 25px;
+  padding-top: 15px;
+}
+.five img {
+  /* width: 300px; */
+  height: 100px;
+  position: relative;
+  top: -350px;
+  padding-left: 480px;
+}
+.five img:hover {
+  padding-top: 5px;
+}
+.six a {
+  position: relative;
+  top: -330px;
+  padding-left: 550px;
+  color: white;
+}
+.seven {
+  padding-left: 400px;
+  position: relative;
+  top: -150px;
+  /* background-color: white; */
+  width: 100%;
+  height: 100px;
+  /* color: white; */
+}
+/* #love {
+  top: -150px;
+  position: relative;
+  background-color: white;
+  height: 300px;
+} */
+.eight {
+  /* width: 150px; */
+  /* height: 50px; */
+  display: flex;
+  position: relative;
+  top: -120px;
+  padding-left: 460px;
+  /* background-color: white; */
+  /* justify-content: space-between; */
+}
+/* .nine .ten.elven {
+  justify-content: space-between;
+} */
+.twelve img {
+  width: 100%;
+  height: 450px;
+}
+.thirteen {
+  position: relative;
+  top: -120px;
+  padding-left: 400px;
+}
+.fourth {
+  display: flex;
+  position: relative;
+  top: -100px;
+  /* display: flex; */
+  justify-content: center;
+}
+.fourth a {
+  text-decoration: none;
+  color: white;
+  padding-left: 20px;
+}
+.fourth a:hover {
+  color: rgb(25, 154, 25);
+}
+.div {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 100px;
+}
+.fifth {
+  background-color: black;
+  width: 100%;
+  height: 600px;
+  top: -59px;
+  position: relative;
+}
+.fifth a {
+  color: white;
+  text-decoration: none;
+}
+.fifth a:hover {
+  color: green;
+}
+.sixth img {
+  width: 200px;
+  height: 100px;
+}
+.seventh,
+.eighth,
+.ninth,
+.tenth {
+  /* width: 110px; */
+  /* display: flex; */
+  height: 400px;
+}
+.eleventh {
+  display: flex;
+  justify-content: space-between;
+}
+.clay0 {
+  display: flex;
+  justify-content: space-between;
+  color: #919491;
+}
+.clay1 {
+  display: flex;
+  /* justify-content: space-between; */
+  /* color: #919491; */
+}
+.clay0 a {
+  color: #919491;
+  /* text-indent: 30px; */
+}
+.clay2 {
+  font-size: small;
+}
+@media (max-width: 768px) {
+  .five b {
+    font-size: 0;
+    padding-left: 0px;
+  }
+  .five img {
+    padding-left: -100px;
+  }
+  .three img {
+    width: 100%;
+  }
+}

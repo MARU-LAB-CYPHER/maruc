@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <h1>Odd and Even numbers</h1>
+      <input id="Score" placeholder="Enter your score" type="text" />
+      <button onclick="getGrade()">Enter</button>
+
+      <script>
+        function getGrade() {
+          let Score = document.getElementById("Score").value;
+          console.log(Score);
+          if (Score % 3 == 0 && Score % 5 == 0) {
+            alert("fizzbuzz");
+          } else if (Score % 3 == 0) {
+            alert("fizz");
+          } else if (Score % 2 == 0) {
+            alert("buzz");
+          } else {
+            alert("number is not divisible");
+          }
+        }
+      </script>
+    </div>
+  </body>
+</html>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Sign up</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -15,7 +15,7 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-  
+    <!-- <link rel="stylesheet" href="signup.css" /> -->
     <style>
       * {
         box-sizing: border-box;
@@ -23,83 +23,252 @@
         border: 0;
       }
       body {
-        background-color: #121212;
-  font-family: "Rubik", sans-serif;
-
+        background-color: black;
+        font-family: Arial, Helvetica, sans-serif;
       }
-      h6 {
+      .double h6 {
         color: white;
         padding-top: -100px;
         font-size: 50px;
         width: 400px;
         font-weight: 800;
       }
-      .navbar {
-        background-color: black;
-        width: 200px;
-        height: 55px;
+      .love {
+        color: white;
+        padding-left: 450px;
+        padding-top: 20px;
       }
-      a {
-        color: green;
+      input {
+        color: white;
+        background-color: black;
+        width: 380px;
+        height: 55px;
+        border: 1px solid white;
+        border-radius: 5px;
+        margin: 0px 0px 0px 450px;
+        border-radius: 5px;
+      }
+      .div a {
+        color: #1ed760;
         padding-left: 450px;
         padding-top: 100px;
         margin-top: 30px;
-
       }
-      .placeholder {
-        background-color: whitesmoke;
-      }
-      button{
-        background-color: rgb(27, 179, 27);
-        width: 400px;
+      button {
+        background-color: #1ed760;
+        width: 380px;
         height: 55px;
         border-radius: 50px;
         margin-left: 450px;
         margin-top: 20px;
       }
-      .hello{
-        border: 1px solid whitesmoke;
+      .hello {
+        border: 1px solid #b3b3b3;
         border-radius: 50px;
-        width:450px;
-        height: 55px;
-        margin-left: 480px;
+        width: 380px;
+        height: 52px;
+        margin-left: 450px;
         margin-top: 20px;
-        padding-top: 23px;
+        padding-top: 15px;
+        padding-left: 60px;
+      }
+      .hello a {
+        padding-left: 50px;
+        text-decoration-line: none;
+        color: white;
+      }
+      .hello2 {
+        border: 1px solid #b3b3b3;
+        border-radius: 50px;
+        width: 380px;
+        height: 52px;
+        margin-left: 450px;
+        margin-top: 20px;
+        padding-top: 15px;
         padding-left: 50px;
       }
-      
+      .hello2 a {
+        padding-left: 60px;
+        text-decoration-line: none;
+        color: white;
+        padding-top: 15px;
+      }
+      .mum {
+        color: #b3b3b3;
+        padding-left: 520px;
+        margin-top: 50px;
+      }
+      .dad a {
+        color: #b3b3b3;
+        margin-top: -10px;
+      }
+      img {
+        width: 20px;
+      }
+      .mixed {
+        margin-left: 620px;
+        color: white;
+        padding-top: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .double h6 {
+          color: white;
+          padding-top: 10px;
+          font-size: 25px;
+          width: 200px;
+          margin-left: 20px;
+          font-weight: 800;
+        }
+        .double img {
+          width: 5px;
+          height: 5px;
+          margin-left: 20px;
+        }
+        .double {
+          margin-top: -100px;
+        }
+        .love {
+          color: white;
+          padding-left: 200px;
+          padding-top: 20px;
+        }
+        input {
+          background-color: black;
+          width: 380px;
+          height: 55px;
+          margin-left: 180px;
+          border: 1px solid white;
+          border-radius: 5px;
+        }
+        .div a {
+          color: #1ed760;
+          padding-left: 180px;
+          padding-top: 100px;
+          margin-top: 30px;
+        }
+        .div {
+          padding-top: 20px;
+        }
+        button {
+          background-color: #1ed760;
+          width: 380px;
+          height: 55px;
+          border-radius: 50px;
+          margin-left: 180px;
+          margin-top: 20px;
+        }
+        .hello {
+          border: 1px solid #b3b3b3;
+          border-radius: 50px;
+          width: 380px;
+          height: 52px;
+          margin-left: 180px;
+          margin-top: 0px;
+          padding-top: 15px;
+          padding-left: 40px;
+        }
+        .mixed {
+          margin-left: 350px;
+          color: white;
+        }
+        .hello a {
+          text-decoration-line: none;
+          color: white;
+          padding-left: 60px;
+        }
+        .hello2 {
+          border: 1px solid #b3b3b3;
+          border-radius: 50px;
+          width: 380px;
+          height: 52px;
+          margin-left: 180px;
+          margin-top: 20px;
+          padding-top: 15px;
+          padding-left: 50px;
+        }
+        .hello2 a {
+          padding-left: 30px;
+          text-decoration-line: none;
+          color: white;
+        }
+        .mum {
+          color: #b3b3b3;
+          padding-left: 120px;
+          margin-top: 50px;
+          margin-left: 130px;
+        }
+        .dad a {
+          color: #b3b3b3;
+          margin-top: -10px;
+        }
+        .dad {
+          margin-left: -280px;
+        }
+        .orange p {
+          padding-left: -550px;
+          margin-left: -260px;
+        }
+        .hatred {
+          margin-left: -270px;
+        }
+      }
     </style>
   </head>
   <body>
     <center>
-      <div style="padding-top: 140px">
-        <img style="width: 50px; height: 50px" src="copy.png" alt="" />
-        <h6 style="margin-top: -20px">Sign up to start listening</h6>
+      <div class="double" style="padding-top: 140px">
+        <img style="width: 50px; height: 50px" src="assets/copy.png" alt="" />
+        <h6 style="margin-top: 0">Sign up to start listening</h6>
       </div>
     </center>
-    <p style="color: white; padding-left: 450px">Email address</p>
-    <center>
-        <div style="padding-left: 450px;" class="container-fluid">
-          <form class="d-flex" role="search">
-            <input
-              style="width: 380px; height: 50px; background-color: black"
-              class="form-control me-2"
-              type="search"
-              placeholder="name@domain.com"
-              aria-label="Search"
-            />
-          </form>
-        </div>
-      </nav>
-    </center>
+    <div class="love">
+      <p>Email address</p>
+    </div>
+
+    <div class="six">
+      <input type="email" required />
+    </div>
 
     <div class="div">
       <a href="">Use phone number instead</a>
     </div>
     <div class="me">
-        <button type="submit">Search</button>
+      <button type="submit"><b>Next</b></button>
     </div>
-    <div><p style="margin-left: 620px; color: white; padding-top: 20px;">or</p></div>
-    <div class="hello"><h5 style="color: white;">Sign up with Google</h5></div>
+    <div class="mixed">
+      <p>or</p>
+    </div>
+    <div class="hello">
+      <b><a href="">Sign up with Google</a></b>
+    </div>
+    <div class="hello2">
+      <b><a href="">Sign up with Apple</a></b>
+    </div>
+    <div class="orange">
+      <p style="color: #b3b3b3; padding-left: 550px; margin-top: 35px">
+        Already have an account ?
+      </p>
+    </div>
+    <div class="hatred">
+      <h6 style="color: white">
+        <a
+          href=""
+          style="color: white; text-decoration: none; padding-left: 620px"
+          ><b>Log in</b></a
+        >
+      </h6>
+    </div>
+    <div class="mum">
+      <p style="font-size: x-small">
+        This site is protected by reCAPTCHA and the Google
+      </p>
+    </div>
+    <div class="dad">
+      <p style="font-size: x-small; padding-left: 550px; margin-top: -20px">
+        <a href="">Privacy Policy</a> <b style="color: #b3b3b3">and</b>
+        <a href="">Terms of Service</a> <b style="color: #b3b3b3">apply</b>
+      </p>
+    </div>
   </body>
 </html>

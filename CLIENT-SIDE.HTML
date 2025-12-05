@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2 id="demo">Hello</h2>
+    <button onclick="changeText()">Click me</button>
+    <button onclick="showAlert()">Click me</button>
+    <script>
+      function changeText() {
+        document.getElementById("demo").innerHTML = "My first name";
+      }
+      function showAlert() {
+        alert = "hello";
+      }
+      let challenge = "30 days of javaScript";
+
+      console.log("30 days of javaScript");
+
+      console.log("30 days of javaScript".length);
+
+      let myString = "30 days of javaScript";
+      let modifiedString =
+        myString.substring(0, 3).toUpperCase() + myString.substring(3);
+      console.log(modifiedString);
+
+      let yourString = "30 days of javaScript";
+      let LowerCaseString = yourString.toLowerCase();
+      console.log(LowerCaseString);
+    </script>
+  </body>
+</html>
